@@ -1,0 +1,38 @@
+# Per-machine identity. Committing this would give every machine the same role.
+config/role.json
+config/local.json
+
+# Media never gets committed.
+*.mkv
+*.mp4
+*.mov
+*.wav
+*.flac
+*.srt
+*.ass
+footage/
+clips/
+output/
+renders/
+
+# Per-machine derived state: ledgers, plans, logs, caches.
+data/
+*.log
+*.lock
+*.part
+
+# Credentials
+*token*.json
+client_secret*.json
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
